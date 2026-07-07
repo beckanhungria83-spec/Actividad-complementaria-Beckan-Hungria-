@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Navegación</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+    <!-- Barra de navegación -->
+    <nav class="fixed top-0 left-0 w-full bg-blue-600 text-white shadow-lg z-50">
+        <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+
+            <h1 class="text-2xl font-bold">
+                Mi Sitio Web
+            </h1>
+
+            <ul class="flex space-x-6">
+                <li>
+                    <a href="#inicio" class="hover:text-yellow-300 transition">
+                        Inicio
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#nosotros" class="hover:text-yellow-300 transition">
+                        Nosotros
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#servicios" class="hover:text-yellow-300 transition">
+                        Servicios
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#contacto" class="hover:text-yellow-300 transition">
+                        Contacto
+                    </a>
+                </li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <!-- Sección Inicio -->
+    <section id="inicio" class="pt-28 h-screen flex flex-col justify-center items-center bg-blue-100">
+        <h2 class="text-4xl font-bold mb-4">Inicio</h2>
+        <p class="text-lg">Bienvenido a nuestro sitio web.</p>
+    </section>
+
+    <!-- Sección Nosotros -->
+    <section id="nosotros" class="h-screen flex flex-col justify-center items-center bg-green-100">
+        <h2 class="text-4xl font-bold mb-4">Nosotros</h2>
+        <p class="text-lg text-center max-w-xl">
+            Somos una empresa dedicada al desarrollo de páginas web modernas y responsivas.
+        </p>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section id="servicios" class="h-screen flex flex-col justify-center items-center bg-yellow-100">
+        <h2 class="text-4xl font-bold mb-4">Servicios</h2>
+        <p class="text-lg">Diseño Web, Desarrollo Web y Soporte Técnico.</p>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="h-screen flex flex-col justify-center items-center bg-red-100">
+        <h2 class="text-4xl font-bold mb-4">Contacto</h2>
+        <p class="text-lg">Correo: contacto@ejemplo.com</p>
+    </section>
+
+</body>
+</html>
